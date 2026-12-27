@@ -446,6 +446,8 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section hotel-specialization" id="telkot"><div><p className="kicker">Featured field notes · Community tourism</p><h2>The Telkot Transformation</h2></div><div><p>A firsthand account of how I worked with residents of Bastola Gaun to explore community homestays, shared hospitality standards and local tourism experiences, and how the community faced the 2015 earthquake.</p><Link className="button button-primary" href="/passions/telkot-homestay-model">Read the Telkot story ↗</Link></div></section>
+
       <section className="section reviews-section" id="reviews" aria-labelledby="reviews-heading">
         <div className="section-heading"><div><p className="kicker">Client testimonials</p><h2 id="reviews-heading">What property owners say.</h2></div><p>Feedback from clients who have worked directly with me on their hospitality businesses.</p></div>
         <div className="reviews-grid">
