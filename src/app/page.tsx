@@ -446,6 +446,23 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section reviews-section" id="reviews" aria-labelledby="reviews-heading">
+        <div className="section-heading"><div><p className="kicker">Client testimonials</p><h2 id="reviews-heading">What property owners say.</h2></div><p>Feedback from clients who have worked directly with me on their hospitality businesses.</p></div>
+        <div className="reviews-grid">
+          <figure className="review-card">
+            <span className="review-category">Hospitality consultancy · OTA setup · Website</span>
+            <blockquote><p>“We are extremely happy with Alok Das’s services. We had struggled to attract guests for a couple of years, but his professional consultancy, setup and round-the-clock availability whenever we needed support have helped us achieve good occupancy. He helped set up our website, which is performing well on search engines, and listed our property on several platforms we didn’t even know existed. He provides comprehensive support. We highly recommend his services.”</p></blockquote>
+            <figcaption><strong>Pulukisi Residence</strong><a href="https://www.pulukisiresidence.com/" target="_blank" rel="noopener noreferrer">Visit property website ↗</a></figcaption>
+          </figure>
+          <figure className="review-card">
+            <span className="review-category">Airbnb listing setup · Host training</span>
+            <blockquote><p>“Great support! Alok completed the setup the very next day after my enquiry and even provided training to my wife and me. His deep knowledge of the industry and the platform’s dos and don’ts helped us understand how to avoid common mistakes and future policy violations. He also shared tips for improving our guests’ experience. He is very kind, humble and helpful. Definitely recommended!”</p></blockquote>
+            <figcaption><strong>Man Kumar Puri</strong><span>Airbnb host · Kapan, Kathmandu</span></figcaption>
+          </figure>
+        </div>
+        <p className="reviews-note">Client-reported experiences, edited for clarity. Results vary by property. Support availability is subject to the agreed service scope.</p>
+      </section>
+
       <section className="section services-section" id="services">
         <div className="services-intro">
           <p className="kicker">How I help</p>
@@ -592,7 +609,7 @@ export default function HomePage() {
         <p>
           Hotel OTA setup - Websites & SEO - Local business growth
           <br />
-          <Link href="/airbnb-listing-nepal">Airbnb listing services</Link> · <Link href="/graphic-design">Graphic design</Link><br /><a href="/privacy">Privacy & analytics</a>
+          <Link href="/airbnb-listing-nepal">Airbnb listing services</Link> · <Link href="/graphic-design">Graphic design</Link> · <Link href="/#reviews">Client reviews</Link><br /><a href="/privacy">Privacy & analytics</a>
         </p>
         <span>© 2026 Alok Das</span>
       </footer>
