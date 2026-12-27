@@ -18,8 +18,8 @@ export default function HotelServicePackages() {
       </div>
       <div className="service-terms" aria-label="Service scope and booking terms">
         <h3>Before we begin</h3>
-        <p className="terms-intro">Clear terms, no surprises. Select a topic for details.</p>
-        <div className="terms-accordion">{serviceTerms.map((note, index) => <details key={note}><summary>{termTitles[index] ?? "Service terms"}</summary><p>{note}</p></details>)}</div>
+        <p className="terms-intro">Clear terms, no surprises. Here is what to expect when working together.</p>
+        <div className="terms-grid">{serviceTerms.map((note, index) => <article key={note} className="term-item"><h4>{termTitles[index] ?? "Service terms"}</h4><p>{note}</p></article>)}</div>
       </div>
     </>
   );
