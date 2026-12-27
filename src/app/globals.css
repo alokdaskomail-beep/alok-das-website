@@ -1686,3 +1686,21 @@ html { scroll-padding-top: 112px; }
   .site-header > nav { display: none; }
   .site-header .mobile-menu { display: block; }
 }
+
+/* Visible service terms, organized for comfortable reading. */
+.service-terms { text-align: left; }
+.service-terms .terms-intro { text-align: left; margin: 6px 0 20px; color: var(--muted); }
+.terms-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.term-item { min-width: 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper-2); }
+.term-item h4 { font-size: 1rem; font-weight: 750; margin: 0 0 8px; color: var(--deep); }
+.service-terms .term-item p { margin: 0; text-align: left; color: var(--muted); font-size: .94rem; line-height: 1.65; }
+.term-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 720px) { .terms-grid { grid-template-columns: minmax(0,1fr); } .term-item { padding: 14px; } }
+
+.site-header > .app-bottom-nav { display: none; }
+@media (max-width: 720px) {
+ body { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+ .site-header > .app-bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 0; padding: 8px 4px calc(8px + env(safe-area-inset-bottom, 0px)); background: var(--paper-2); border-top: 1px solid var(--line); box-shadow: 0 -5px 24px rgba(18,38,28,.10); z-index: 40; }
+ .app-bottom-nav a, .app-bottom-nav button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; border: 0; background: transparent; color: var(--deep); font: inherit; font-size: 11px; font-weight: 700; cursor: pointer; }
+ .floating-whatsapp { display: none; }
+}
