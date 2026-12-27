@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef } from "react";
+import { Home, Briefcase, BedDouble, MessageCircle, Menu } from "lucide-react";
 import { hotelWhatsappUrl } from "../../lib/hotel-services";
 
 const navLinks = [
@@ -68,6 +69,13 @@ export default function Header() {
           </a>
         </nav>
       </details>
+      <nav className="app-bottom-nav" aria-label="Quick mobile navigation">
+        <Link href="/" onClick={closeMenu}><Home size={21} aria-hidden="true" /><span>Home</span></Link>
+        <Link href="/#services" onClick={closeMenu}><Briefcase size={21} aria-hidden="true" /><span>Services</span></Link>
+        <Link href="/airbnb-listing-nepal" aria-current={pathname === "/airbnb-listing-nepal" ? "page" : undefined} onClick={closeMenu}><BedDouble size={21} aria-hidden="true" /><span>Airbnb</span></Link>
+        <a href={hotelWhatsappUrl} onClick={closeMenu}><MessageCircle size={21} aria-hidden="true" /><span>Contact</span></a>
+        <button type="button" aria-label="Open full navigation" onClick={() => { if (mobileMenu.current) { mobileMenu.current.open = !mobileMenu.current.open; if (mobileMenu.current.open) mobileMenu.current.querySelector("summary")?.focus(); } }}><Menu size={21} aria-hidden="true" /><span>More</span></button>
+      </nav>
     </header>
   );
 }

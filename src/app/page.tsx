@@ -28,6 +28,16 @@ type Project = {
 
 const projects: Project[] = [
   {
+    name: "Pulukisi Residence",
+    url: "https://www.pulukisiresidence.com/",
+    domain: "pulukisiresidence.com",
+    type: "Hospitality - Property website",
+    result: "A hospitality website project for Pulukisi Residence.",
+    measure: "Property website",
+    color: "green",
+    featured: true,
+  },
+  {
     name: "Shangri-La Boutique Hotel",
     url: "https://shangri-laboutiquehotel.com/",
     domain: "shangri-laboutiquehotel.com",
@@ -191,7 +201,7 @@ export default function HomePage() {
                 "@type": "Person",
                 "@id": "https://alokdas.com.np/#alok-das",
                 name: "Alok Das",
-                jobTitle: "Hotel OTA and Digital Growth Consultant",
+                jobTitle: "Independent Hospitality and Digital Growth Consultant",
                 url: "https://alokdas.com.np/",
                 image: "https://alokdas.com.np/images/alok-das.jpg",
                 telephone: phone,
@@ -207,6 +217,8 @@ export default function HomePage() {
                   "WhatsApp journeys",
                   "Automation",
                   "Hotel distribution",
+                  "Airbnb listing setup",
+                  "Graphic design",
                 ],
               },
               {
@@ -227,6 +239,8 @@ export default function HomePage() {
                   "Automation",
                   "Hotel growth systems",
                   "Practical hotel and OTA training",
+                  "Airbnb listing setup",
+                  "Creative design and signage",
                 ],
               },
             ],
@@ -256,6 +270,7 @@ export default function HomePage() {
             <Link className="button button-secondary" href="/hotel-growth">
               Explore hotel services
             </Link>
+            <Link className="button button-secondary" href="/airbnb-listing-nepal">Airbnb listing setup</Link>
           </div>
           <div className="hero-terms" aria-label="Service highlights">
             <span>OTA setup & optimization</span>
@@ -263,9 +278,9 @@ export default function HomePage() {
             <span>Practical team training</span>
           </div>
           <div className="hero-proof">
-            <strong>10+</strong>
+            <strong>15+</strong>
             <span>
-              years of hotel online marketing experience. Work directly with me in Nepali or English.
+              years of industry experience. Work directly with me in Nepali or English.
             </span>
           </div>
         </div>
@@ -431,6 +446,23 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section reviews-section" id="reviews" aria-labelledby="reviews-heading">
+        <div className="section-heading"><div><p className="kicker">Client testimonials</p><h2 id="reviews-heading">What property owners say.</h2></div><p>Feedback from clients who have worked directly with me on their hospitality businesses.</p></div>
+        <div className="reviews-grid">
+          <figure className="review-card">
+            <span className="review-category">Hospitality consultancy · OTA setup · Website</span>
+            <blockquote><p>“We are extremely happy with Alok Das’s services. We had struggled to attract guests for a couple of years, but his professional consultancy, setup and round-the-clock availability whenever we needed support have helped us achieve good occupancy. He helped set up our website, which is performing well on search engines, and listed our property on several platforms we didn’t even know existed. He provides comprehensive support. We highly recommend his services.”</p></blockquote>
+            <figcaption><strong>Pulukisi Residence</strong><a href="https://www.pulukisiresidence.com/" target="_blank" rel="noopener noreferrer">Visit property website ↗</a></figcaption>
+          </figure>
+          <figure className="review-card">
+            <span className="review-category">Airbnb listing setup · Host training</span>
+            <blockquote><p>“Great support! Alok completed the setup the very next day after my enquiry and even provided training to my wife and me. His deep knowledge of the industry and the platform’s dos and don’ts helped us understand how to avoid common mistakes and future policy violations. He also shared tips for improving our guests’ experience. He is very kind, humble and helpful. Definitely recommended!”</p></blockquote>
+            <figcaption><strong>Man Kumar Puri</strong><span>Airbnb host · Kapan, Kathmandu</span></figcaption>
+          </figure>
+        </div>
+        <p className="reviews-note">Client-reported experiences, edited for clarity. Results vary by property. Support availability is subject to the agreed service scope.</p>
+      </section>
+
       <section className="section services-section" id="services">
         <div className="services-intro">
           <p className="kicker">How I help</p>
@@ -508,7 +540,7 @@ export default function HomePage() {
 
       <section className="section hotel-specialization" id="other-services">
         <div><p className="kicker">Additional digital services</p><h2>Websites, SEO and advertising support.</h2></div>
-        <div><p>Hotel website improvements, search visibility, Meta and Google campaigns, and guest communication workflows can be quoted separately. I also take on selected website and enquiry-system projects for other service businesses.</p><a className="button button-secondary" href={businessWhatsappUrl}>Discuss a custom project <Arrow /></a></div>
+        <div><p>Hotel website improvements, search visibility, Meta and Google campaigns, and guest communication workflows can be quoted separately. I also take on selected website and enquiry-system projects for other service businesses.</p><a className="button button-secondary" href={businessWhatsappUrl}>Discuss a custom project <Arrow /></a><div className="hero-actions"><Link className="button button-secondary" href="/graphic-design">Creative design & signage</Link></div></div>
       </section>
 
       <section className="section about-section" id="about">
@@ -531,16 +563,16 @@ export default function HomePage() {
             A hands-on systems partner for independent hospitality owners.
           </h2>
           <p>
-            I&apos;m Alok Das, with more than 10 years of hotel online marketing
-            experience. I work personally with each property. I help
+            I&apos;m Alok Das, an independent consultant with more than 15 years of industry experience serving hotels and trekking companies in Nepal, Australia and the USA. I work personally with each property. I help
             independent properties in Nepal improve OTA setup, websites, search
             visibility and practical guest communication routines. I also take on selected
             website and enquiry-system projects for other service businesses.
           </p>
           <div className="about-facts">
             <span>Based in Nepal</span>
-            <span>Available for remote work</span>
+            <span>On-site and remote consultation</span>
             <span>Focused on independent hospitality</span>
+            <span>Google Digital Garage: The Fundamentals of Digital Marketing (2021)</span>
           </div>
         </div>
       </section>
@@ -577,7 +609,7 @@ export default function HomePage() {
         <p>
           Hotel OTA setup - Websites & SEO - Local business growth
           <br />
-          <a href="/privacy">Privacy & analytics</a>
+          <Link href="/airbnb-listing-nepal">Airbnb listing services</Link> · <Link href="/graphic-design">Graphic design</Link> · <Link href="/#reviews">Client reviews</Link><br /><a href="/privacy">Privacy & analytics</a>
         </p>
         <span>© 2026 Alok Das</span>
       </footer>
