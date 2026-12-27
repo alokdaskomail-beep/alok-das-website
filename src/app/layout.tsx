@@ -6,14 +6,14 @@ const siteUrl = "https://alokdas.com.np";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Alok Das | Hotel & Local Business Digital Growth in Nepal",
+  title: "Alok Das | Airbnb, Hotel OTA & Digital Growth Consultant in Nepal",
   description:
-    "OTA setup, hotel websites and training for independent hospitality properties, plus practical visibility and enquiry systems for selected local service businesses in Kathmandu Valley.",
+    "Independent Airbnb listing and hotel OTA setup consultant in Nepal, with hospitality websites, SEO, training and creative design services.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Hotel & Local Business Digital Growth in Nepal",
+    title: "Airbnb, Hotel OTA & Digital Growth in Nepal",
     description:
       "Practical booking, visibility and enquiry systems for independent hotels and selected local service businesses in Nepal.",
     url: siteUrl,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hotel & Local Business Digital Growth in Nepal | Alok Das",
+    title: "Airbnb, Hotel OTA & Digital Growth in Nepal | Alok Das",
     description: "OTA setup, websites, SEO, training and practical enquiry systems for businesses in Nepal.",
     images: ["/og.png"],
   },
