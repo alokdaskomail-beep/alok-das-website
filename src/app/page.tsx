@@ -28,6 +28,16 @@ type Project = {
 
 const projects: Project[] = [
   {
+    name: "Pulukisi Residence",
+    url: "https://www.pulukisiresidence.com/",
+    domain: "pulukisiresidence.com",
+    type: "Hospitality - Property website",
+    result: "A hospitality website project for Pulukisi Residence.",
+    measure: "Property website",
+    color: "green",
+    featured: true,
+  },
+  {
     name: "Shangri-La Boutique Hotel",
     url: "https://shangri-laboutiquehotel.com/",
     domain: "shangri-laboutiquehotel.com",
