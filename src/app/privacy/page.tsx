@@ -1,5 +1,7 @@
 export const metadata = {
   title: "Privacy & Analytics | Alok Das",
+  alternates: { canonical: "/privacy" },
+  openGraph: { title: "Privacy & Analytics | Alok Das", url: "https://alokdas.com.np/privacy", description: "Privacy information for website visitors and customer enquiries." },
   description:
     "How alokdas.com.np uses basic analytics, contact links and enquiry information.",
 };
