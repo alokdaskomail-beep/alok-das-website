@@ -222,7 +222,7 @@ export default function HomePage() {
                 ],
               },
               {
-                "@type": "ProfessionalService",
+                "@type": "Organization",
                 "@id": "https://alokdas.com.np/#digital-growth",
                 name: "Alok Das - Hotel OTA and Digital Growth Services",
                 url: "https://alokdas.com.np/",
@@ -230,7 +230,10 @@ export default function HomePage() {
                   "OTA setup and optimization, hotel websites, SEO, guest communication and professional property photography for independent hotels, guesthouses, hostels and tourism properties in Nepal. Selected service business projects also available.",
                 founder: { "@id": "https://alokdas.com.np/#alok-das" },
                 areaServed: ["Nepal", "Kathmandu"],
-                serviceType: [
+                hasOfferCatalog: {
+                  "@type": "OfferCatalog",
+                  name: "Hospitality and digital growth services",
+                  itemListElement: [
                   "Website design and development",
                   "SEO",
                   "Google Ads",
@@ -241,7 +244,11 @@ export default function HomePage() {
                   "Practical hotel and OTA training",
                   "Airbnb listing setup",
                   "Creative design and signage",
-                ],
+                ].map(name => ({
+                    "@type": "Offer",
+                    itemOffered: { "@type": "Service", name, serviceType: name, provider: { "@id": "https://alokdas.com.np/#alok-das" } },
+                  })),
+                },
               },
             ],
           }),
