@@ -201,7 +201,7 @@ export default function HomePage() {
                 "@type": "Person",
                 "@id": "https://alokdas.com.np/#alok-das",
                 name: "Alok Das",
-                jobTitle: "Hotel OTA and Digital Growth Consultant",
+                jobTitle: "Independent Hospitality and Digital Growth Consultant",
                 url: "https://alokdas.com.np/",
                 image: "https://alokdas.com.np/images/alok-das.jpg",
                 telephone: phone,
@@ -217,6 +217,8 @@ export default function HomePage() {
                   "WhatsApp journeys",
                   "Automation",
                   "Hotel distribution",
+                  "Airbnb listing setup",
+                  "Graphic design",
                 ],
               },
               {
@@ -237,6 +239,8 @@ export default function HomePage() {
                   "Automation",
                   "Hotel growth systems",
                   "Practical hotel and OTA training",
+                  "Airbnb listing setup",
+                  "Creative design and signage",
                 ],
               },
             ],
@@ -266,6 +270,7 @@ export default function HomePage() {
             <Link className="button button-secondary" href="/hotel-growth">
               Explore hotel services
             </Link>
+            <Link className="button button-secondary" href="/airbnb-listing-nepal">Airbnb listing setup</Link>
           </div>
           <div className="hero-terms" aria-label="Service highlights">
             <span>OTA setup & optimization</span>
@@ -273,9 +278,9 @@ export default function HomePage() {
             <span>Practical team training</span>
           </div>
           <div className="hero-proof">
-            <strong>10+</strong>
+            <strong>15+</strong>
             <span>
-              years of hotel online marketing experience. Work directly with me in Nepali or English.
+              years of industry experience. Work directly with me in Nepali or English.
             </span>
           </div>
         </div>
@@ -518,7 +523,7 @@ export default function HomePage() {
 
       <section className="section hotel-specialization" id="other-services">
         <div><p className="kicker">Additional digital services</p><h2>Websites, SEO and advertising support.</h2></div>
-        <div><p>Hotel website improvements, search visibility, Meta and Google campaigns, and guest communication workflows can be quoted separately. I also take on selected website and enquiry-system projects for other service businesses.</p><a className="button button-secondary" href={businessWhatsappUrl}>Discuss a custom project <Arrow /></a></div>
+        <div><p>Hotel website improvements, search visibility, Meta and Google campaigns, and guest communication workflows can be quoted separately. I also take on selected website and enquiry-system projects for other service businesses.</p><a className="button button-secondary" href={businessWhatsappUrl}>Discuss a custom project <Arrow /></a><div className="hero-actions"><Link className="button button-secondary" href="/graphic-design">Creative design & signage</Link></div></div>
       </section>
 
       <section className="section about-section" id="about">
@@ -541,16 +546,16 @@ export default function HomePage() {
             A hands-on systems partner for independent hospitality owners.
           </h2>
           <p>
-            I&apos;m Alok Das, with more than 10 years of hotel online marketing
-            experience. I work personally with each property. I help
+            I&apos;m Alok Das, an independent consultant with more than 15 years of industry experience serving hotels and trekking companies in Nepal, Australia and the USA. I work personally with each property. I help
             independent properties in Nepal improve OTA setup, websites, search
             visibility and practical guest communication routines. I also take on selected
             website and enquiry-system projects for other service businesses.
           </p>
           <div className="about-facts">
             <span>Based in Nepal</span>
-            <span>Available for remote work</span>
+            <span>On-site and remote consultation</span>
             <span>Focused on independent hospitality</span>
+            <span>Google Digital Garage: The Fundamentals of Digital Marketing (2021)</span>
           </div>
         </div>
       </section>
@@ -587,7 +592,7 @@ export default function HomePage() {
         <p>
           Hotel OTA setup - Websites & SEO - Local business growth
           <br />
-          <a href="/privacy">Privacy & analytics</a>
+          <Link href="/airbnb-listing-nepal">Airbnb listing services</Link> · <Link href="/graphic-design">Graphic design</Link><br /><a href="/privacy">Privacy & analytics</a>
         </p>
         <span>© 2026 Alok Das</span>
       </footer>
