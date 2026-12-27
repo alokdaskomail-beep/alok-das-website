@@ -222,7 +222,7 @@ export default function HomePage() {
                 ],
               },
               {
-                "@type": "ProfessionalService",
+                "@type": "Organization",
                 "@id": "https://alokdas.com.np/#digital-growth",
                 name: "Alok Das - Hotel OTA and Digital Growth Services",
                 url: "https://alokdas.com.np/",
@@ -230,7 +230,10 @@ export default function HomePage() {
                   "OTA setup and optimization, hotel websites, SEO, guest communication and professional property photography for independent hotels, guesthouses, hostels and tourism properties in Nepal. Selected service business projects also available.",
                 founder: { "@id": "https://alokdas.com.np/#alok-das" },
                 areaServed: ["Nepal", "Kathmandu"],
-                serviceType: [
+                hasOfferCatalog: {
+                  "@type": "OfferCatalog",
+                  name: "Hospitality and digital growth services",
+                  itemListElement: [
                   "Website design and development",
                   "SEO",
                   "Google Ads",
@@ -241,7 +244,11 @@ export default function HomePage() {
                   "Practical hotel and OTA training",
                   "Airbnb listing setup",
                   "Creative design and signage",
-                ],
+                ].map(name => ({
+                    "@type": "Offer",
+                    itemOffered: { "@type": "Service", name, serviceType: name, provider: { "@id": "https://alokdas.com.np/#alok-das" } },
+                  })),
+                },
               },
             ],
           }),
@@ -445,6 +452,8 @@ export default function HomePage() {
           </a>
         </div>
       </section>
+
+      <section className="section hotel-specialization" id="telkot"><div><p className="kicker">Featured field notes · Community tourism</p><h2>The Telkot Transformation</h2></div><div><p>A firsthand account of how I worked with residents of Bastola Gaun to explore community homestays, shared hospitality standards and local tourism experiences, and how the community faced the 2015 earthquake.</p><Link className="button button-primary" href="/passions/telkot-homestay-model">Read the Telkot story ↗</Link></div></section>
 
       <section className="section reviews-section" id="reviews" aria-labelledby="reviews-heading">
         <div className="section-heading"><div><p className="kicker">Client testimonials</p><h2 id="reviews-heading">What property owners say.</h2></div><p>Feedback from clients who have worked directly with me on their hospitality businesses.</p></div>
